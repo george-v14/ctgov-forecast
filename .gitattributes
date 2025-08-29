@@ -1,0 +1,16 @@
+# Make sure Python is recognized as the main language
+*.py linguist-language=Python
+
+# Normalize line endings (Windows vs Mac/Linux)
+* text=auto eol=lf
+
+# Mark common data files as binary (prevents diff/merge issues)
+*.csv binary
+*.parquet binary
+
+# Jupyter notebooks as text (so diffs are readable)
+*.ipynb text
+
+# Ignore large data files for GitHub linguist stats
+*.csv linguist-vendored
+*.parquet linguist-vendored

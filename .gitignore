@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Poetry
+.venv/
+poetry.lock
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Data outputs
+data/raw/
+data/figures/
+*.csv
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db
